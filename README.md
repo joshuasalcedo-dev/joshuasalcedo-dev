@@ -16,7 +16,7 @@ Java-first systems & domain engineer building local-first desktop tools and reus
 | 🧩 | **[schema-model](https://github.com/joshuasalcedo-dev/schema-model)**<br>[![Maven Central](https://img.shields.io/maven-central/v/io.joshuasalcedo/schema-model?label=Maven%20Central&color=0b7dbe)](https://central.sonatype.com/artifact/io.joshuasalcedo/schema-model) | Models, records, and actions as data, run by one engine: typed fields, invariants, and business rules in CEL. [Docs](https://joshuasalcedo-dev.github.io/schema-model/) |
 | 🔍 | **[semantic-model](https://github.com/joshuasalcedo-dev/semantic-model)** | Infers the structure inside existing data: what a value represents, what a file holds, and what model describes it (Java library & CLI). |
 | 💎 | **[value-object](https://github.com/joshuasalcedo-dev/value-object)** | Small, immutable, self-validating Domain-Driven Design value objects for Java. |
-| 📖 | **[wikijs-client](https://github.com/joshuasalcedo-dev/wikijs-client)** | Typed, asynchronous Java 25 client & Spring Boot starter for Wiki.js 3 (326 OpenAPI-generated methods, sealed exceptions, virtual threads). |
+| 📖 | **[wikijs-client](https://github.com/joshuasalcedo-dev/wikijs-client)** | Unofficial Java 25 client, standalone CLI (with two-way Markdown sync), MCP config helper, and Spring Boot/GraphQL starters for Wiki.js 3. |
 | 🎨 | **[swafx](https://github.com/joshuasalcedo-dev/swafx)** | shadcn-style components, Tailwind-inspired styling, and app state for JavaFX. |
 | 📄 | **[reportkit](https://github.com/joshuasalcedo-dev/reportkit)** | Reports, dashboards, and invoices in plain Java, exported as HTML or PDF. |
 
